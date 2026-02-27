@@ -1,0 +1,133 @@
+/* --- Styles Généraux --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #d1d1d1; /* Fond de la page */
+    margin: 0;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+/* --- Conteneur du CV --- */
+.cv-container {
+    display: flex; /* Créer les deux colonnes */
+    width: 850px;
+    background-color: white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    min-height: 1100px;
+}
+
+/* --- Colonne Gauche (Sidebar Rose) --- */
+.sidebar {
+    width: 35%;
+    background-color: #f2dada; /* Rose poudré comme le modèle */
+    padding: 30px 20px;
+    color: #5d3a3a;
+}
+
+.sidebar img {
+    width: 100%;
+    border: 5px solid #8e5a5a;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.sidebar h2 {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid #8e5a5a;
+    margin-top: 30px;
+    padding-bottom: 5px;
+}
+
+.sidebar ul {
+    list-style: none; /* Enlever les points noirs */
+    padding: 0;
+}
+
+.sidebar li {
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+}
+
+/* --- Colonne Droite (Contenu Principal) --- */
+.main-content {
+    width: 65%;
+    padding: 50px 40px;
+}
+
+h1 {
+    color: #8e5a5a;
+    font-size: 2.8rem;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    font-size: 1.3rem;
+    color: #333;
+    margin-top: 5px;
+    margin-bottom: 40px;
+}
+
+/* Titres de section avec le carré bordeaux */
+.section-title {
+    color: #5d3a3a;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.section-title::before {
+    content: "";
+    width: 15px;
+    height: 15px;
+    background-color: #8e5a5a; /* Le petit carré du modèle Lynda */
+    margin-right: 12px;
+    display: inline-block;
+}
+
+/* Barres de progression pour les langues */
+.skill-bar {
+    background-color: white;
+    height: 10px;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.skill-level {
+    background-color: #8e5a5a;
+    height: 100%;
+}
+/* Style des réseaux sociaux */
+.social-list {
+list-style: none;
+padding: 0;
+}
+
+.social-list li {
+margin-bottom: 10px;
+}
+
+.social-list a {
+text-decoration: none; /* Enlever le soulignement */
+color: #5d3a3a; /* Couleur marron sombre */
+font-weight: bold;
+display: flex;
+align-items: center;
+transition: 0.3s;
+}
+
+.social-list a:hover {
+color: #8e5a5a; /* Change de couleur au survol */
+padding-left: 5px;
+}
+
+/* Optionnel : Ajouter une petite puce devant */
+.social-list a::before {
+content: "→";
+margin-right: 8px;
+color: #8e5a5a;
+}
